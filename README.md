@@ -8,10 +8,10 @@
 
 Here are the official project files included in my repository:
 
-* Hotel Performance Analytics.pbix — The complete interactive Power BI dashboard application created by me.
-* Hotel Performance Analytics.xlsx — The cleaned, processed, and validated dataset I used as my data foundation.
-* Hotel Performance Analytics-image .pdf — High-resolution PDF export of my three dashboard pages.
-* Hotel Performance Analytics-video.mp4 — My full video walkthrough demonstrating my dashboard interactions and layout features.
+* [Hotel Performance Analytics.pbix](./Hotel%20Performance%20Analytics.pbix) — The complete interactive Power BI dashboard application created by me.
+* [Hotel Performance Analytics.xlsx](./Hotel%20Performance%20Analytics.xlsx) — The cleaned, processed, and validated dataset I used as my data foundation.
+* [Hotel Performance Analytics-image .pdf](./Hotel%20Performance%20Analytics-image%20.pdf) — High-resolution PDF export of my three dashboard pages.
+* [Hotel Performance Analytics-video.mp4](./Hotel%20Performance%20Analytics-video.mp4) — My full video walkthrough demonstrating my dashboard interactions and layout features.
 
 ---
 
